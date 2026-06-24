@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dealership Evaluator | Premium Car Selection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    
+    <div class="container">
+        <header>
+            <h1>Dealership <span class="accent">Evaluator</span></h1>
+            <p>Find the best deals across all local dealers.</p>
+        </header>
+
+        <main>
+            <section class="selection-card">
+                <div class="form-group">
+                    <label for="product-select">Select a Product</label>
+                    <select id="product-select">
+                        <option value="" disabled selected>Choose a car model...</option>
+                    </select>
+                </div>
+            </section>
+
+            <section id="results-section" class="hidden">
+                <div class="product-info" id="product-details">
+                    <!-- Product details injected here -->
+                </div>
+
+                <div class="dealer-grid" id="dealer-prices">
+                    <!-- Dealer cards injected here -->
+                </div>
+
+                <div class="comparison-table-wrapper">
+                    <h3>Price Comparison Table</h3>
+                    <table id="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Dealer Name</th>
+                                <th>Price</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-body">
+                            <!-- Table rows injected here -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Dealership Evaluator Microservices Project</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
